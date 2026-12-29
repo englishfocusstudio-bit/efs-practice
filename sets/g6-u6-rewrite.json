@@ -1,0 +1,93 @@
+{
+  "id": "g6-u6-rewrite",
+  "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 10. SENTENCE REWRITING",
+  "type": "grammar",
+  "cards": [
+    {
+      "front": "X.1. It’s good if children go to bed early. → Children should ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "Children should go to bed early.",
+      "extra1": "Dấu hiệu: It’s good if = tốt nếu",
+      "extra2": "Cách làm: should + V nguyên mẫu; go to bed = đi ngủ."
+    },
+    {
+      "front": "X.2. It’s not a good idea for students to copy other students’ work. → Students shouldn’t ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "Students shouldn’t copy other students’ work.",
+      "extra1": "Dấu hiệu: not a good idea = không nên",
+      "extra2": "Cách làm: shouldn’t + V nguyên mẫu; copy other students’ work = chép bài của bạn."
+    },
+    {
+      "front": "X.3. It’s not a good idea for children to lie to their parents. → Children shouldn’t ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "Children shouldn’t lie to their parents.",
+      "extra1": "Dấu hiệu: not a good idea",
+      "extra2": "Cách làm: shouldn’t + V; lie to somebody = nói dối ai."
+    },
+    {
+      "front": "X.4. It’s good if you say “Thank you” to a person who has helped you. → You should ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "You should say “Thank you” to a person who has helped you.",
+      "extra1": "Dấu hiệu: It’s good if = nên",
+      "extra2": "Cách làm: should + V say; giữ nguyên cụm bổ nghĩa who has helped you."
+    },
+    {
+      "front": "X.5. There is no water in the bottle. → There isn’t ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "There isn’t any water in the bottle.",
+      "extra1": "Dấu hiệu: no water; water không đếm được",
+      "extra2": "Cách làm: There is no + N → There isn’t any + N."
+    },
+    {
+      "front": "X.6. We have no peach flowers for the New Year here. → We don’t have ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "We don’t have any peach flowers for the New Year here.",
+      "extra1": "Dấu hiệu: have no + N; We",
+      "extra2": "Cách làm: S + have no + N → S + don’t have any + N. peach flowers = hoa đào."
+    },
+    {
+      "front": "X.7. It’s a good idea to clean our house before Tet. → We should ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "We should clean our house before Tet.",
+      "extra1": "Dấu hiệu: a good idea",
+      "extra2": "Cách làm: We + should + V nguyên mẫu; before Tet = trước Tết."
+    },
+    {
+      "front": "X.8. It’s not a good idea to ask for lucky money. → You shouldn’t ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "You shouldn’t ask for lucky money.",
+      "extra1": "Dấu hiệu: not a good idea",
+      "extra2": "Cách làm: You + shouldn’t + V; ask for = xin/đòi."
+    },
+    {
+      "front": "X.9. There are no red envelopes on the table. → There aren’t ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "There aren’t any red envelopes on the table.",
+      "extra1": "Dấu hiệu: no + danh từ số nhiều red envelopes",
+      "extra2": "Cách làm: There are no + N số nhiều → There aren’t any + N số nhiều."
+    },
+    {
+      "front": "X.10. My brother has no new clothes for Tet. → My brother doesn’t have ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "My brother doesn’t have any new clothes for Tet.",
+      "extra1": "Dấu hiệu: has no; My brother = he",
+      "extra2": "Cách làm: has no + N → doesn’t have any + N; sau doesn’t dùng have."
+    },
+    {
+      "front": "X.11. It’s good if we help our parents prepare for Tet. → We should ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "We should help our parents prepare for Tet.",
+      "extra1": "Dấu hiệu: It’s good if",
+      "extra2": "Cách làm: should + V; help + người + V (hoặc to V)."
+    },
+    {
+      "front": "X.12. It’s not a good idea to fight with other people at Tet. → We shouldn’t ...",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "We shouldn’t fight with other people at Tet.",
+      "extra1": "Dấu hiệu: not a good idea",
+      "extra2": "Cách làm: shouldn’t + V; fight with = đánh nhau/cãi nhau với."
+    }
+  ],
+  "grade": "6",
+  "unit": "6"
+}
