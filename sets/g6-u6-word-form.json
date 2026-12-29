@@ -1,0 +1,49 @@
+{
+  "id": "g6-u6-word-form",
+  "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 08. WORD FORMATION",
+  "type": "word-formation",
+  "cards": [
+    {
+      "front": "VII.1. Tet is a ______ festival in Viet Nam. (TRADITION)",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "traditional",
+      "extra1": "Dấu hiệu: a ___ festival: trước danh từ festival cần tính từ",
+      "extra2": "Cách làm: tradition (n) = truyền thống; traditional (adj) = thuộc truyền thống; traditionally (adv) = theo truyền thống.",
+      "example": "Tet is a traditional festival in Viet Nam."
+    },
+    {
+      "front": "VII.2. We put up many ______ in our house. (DECORATE)",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "decorations",
+      "extra1": "Dấu hiệu: many + danh từ đếm được số nhiều",
+      "extra2": "Cách làm: decorate (v) = trang trí; decoration (n) = đồ trang trí; decorative (adj) = có tính trang trí.",
+      "example": "We put up many decorations in our house."
+    },
+    {
+      "front": "VII.3. Children often receive ______ money at Tet. (LUCK)",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "lucky",
+      "extra1": "Dấu hiệu: ___ money: tính từ bổ nghĩa danh từ; lucky money là cụm cố định",
+      "extra2": "Cách làm: luck (n) = may mắn; lucky (adj) = may mắn; luckily (adv) = may thay; unlucky (adj) = không may.",
+      "example": "Children often receive lucky money at Tet."
+    },
+    {
+      "front": "VII.4. The fireworks are very ______. (COLOUR)",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "colourful",
+      "extra1": "Dấu hiệu: are + very + tính từ: mô tả pháo hoa",
+      "extra2": "Cách làm: colour (n/v) = màu sắc/tô màu; colourful (adj) = nhiều màu sắc; colourless (adj) = không màu.",
+      "example": "The fireworks are very colourful."
+    },
+    {
+      "front": "VII.5. People enjoy the New Year ______. (CELEBRATE)",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "celebration",
+      "extra1": "Dấu hiệu: the New Year ___: cần danh từ làm tân ngữ của enjoy",
+      "extra2": "Cách làm: celebrate (v) = đón mừng; celebration (n) = lễ kỷ niệm/sự ăn mừng; celebratory (adj) = mang tính ăn mừng.",
+      "example": "People enjoy the New Year celebration."
+    }
+  ],
+  "grade": "6",
+  "unit": "6"
+}
