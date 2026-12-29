@@ -1,0 +1,65 @@
+{
+  "id": "g6-u6-error-correction",
+  "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 09. ERROR CORRECTION",
+  "type": "grammar",
+  "cards": [
+    {
+      "front": "VIII.1. Tìm và sửa MỘT lỗi: Children should to listen to their parents.",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "Children should listen to their parents.",
+      "extra1": "Dấu hiệu: should to listen",
+      "extra2": "Cách làm: should + V nguyên mẫu không to → bỏ to."
+    },
+    {
+      "front": "VIII.2. Tìm và sửa MỘT lỗi: We shouldn’t makes noise during the meal.",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "We shouldn’t make noise during the meal.",
+      "extra1": "Dấu hiệu: shouldn’t makes",
+      "extra2": "Cách làm: shouldn’t + V nguyên mẫu → makes thành make."
+    },
+    {
+      "front": "VIII.3. Tìm và sửa MỘT lỗi: She should visits her grandparents at Tet.",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "She should visit her grandparents at Tet.",
+      "extra1": "Dấu hiệu: should visits",
+      "extra2": "Cách làm: Sau should không thêm -s dù chủ ngữ là she."
+    },
+    {
+      "front": "VIII.4. Tìm và sửa MỘT lỗi: There are some water in the bottle.",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "There is some water in the bottle.",
+      "extra1": "Dấu hiệu: water không đếm được",
+      "extra2": "Cách làm: There is + N không đếm được."
+    },
+    {
+      "front": "VIII.5. Tìm và sửa MỘT lỗi: We don’t have some milk in the fridge.",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "We don’t have any milk in the fridge.",
+      "extra1": "Dấu hiệu: don’t phủ định; milk không đếm được",
+      "extra2": "Cách làm: Trong câu phủ định thông thường dùng any, không dùng some."
+    },
+    {
+      "front": "VIII.6. Tìm và sửa MỘT lỗi: Do you has any balloons?",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "Do you have any balloons?",
+      "extra1": "Dấu hiệu: Do + you + has",
+      "extra2": "Cách làm: Sau Do/Does dùng V nguyên mẫu; has thành have."
+    },
+    {
+      "front": "VIII.7. Tìm và sửa MỘT lỗi: He shouldn’t to break things at Tet.",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "He shouldn’t break things at Tet.",
+      "extra1": "Dấu hiệu: shouldn’t to break",
+      "extra2": "Cách làm: shouldn’t + V nguyên mẫu không to."
+    },
+    {
+      "front": "VIII.8. Tìm và sửa MỘT lỗi: There is some red envelopes on the table.",
+      "backTitle": "Đáp án & hướng dẫn",
+      "backContent": "There are some red envelopes on the table.",
+      "extra1": "Dấu hiệu: red envelopes số nhiều",
+      "extra2": "Cách làm: There are + N số nhiều."
+    }
+  ],
+  "grade": "6",
+  "unit": "6"
+}
