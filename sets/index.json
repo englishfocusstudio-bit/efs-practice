@@ -292,5 +292,155 @@
     "count": 10,
     "file": "sets/vietnamese-countryside-cultural-heritage-ex1.json",
     "status": "published"
+  },
+  {
+    "id": "g6-u6-phonetics",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 01. PHONETICS",
+    "grade": "6",
+    "unit": "6",
+    "type": "phonetics",
+    "count": 10,
+    "file": "sets/g6-u6-phonetics.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-vocabulary",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 02. VOCABULARY",
+    "grade": "6",
+    "unit": "6",
+    "type": "mixed",
+    "count": 15,
+    "file": "sets/g6-u6-vocabulary.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-word-bank",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 03. WORD BANK",
+    "grade": "6",
+    "unit": "6",
+    "type": "mixed",
+    "count": 6,
+    "file": "sets/g6-u6-word-bank.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-should",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 04. SHOULD / SHOULDN’T",
+    "grade": "6",
+    "unit": "6",
+    "type": "grammar",
+    "count": 10,
+    "file": "sets/g6-u6-should.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-some-any",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 05. SOME / ANY",
+    "grade": "6",
+    "unit": "6",
+    "type": "grammar",
+    "count": 10,
+    "file": "sets/g6-u6-some-any.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-grammar-mcq",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 06. GRAMMAR MCQ",
+    "grade": "6",
+    "unit": "6",
+    "type": "grammar",
+    "count": 8,
+    "file": "sets/g6-u6-grammar-mcq.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-verb-forms",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 07. VERB FORMS",
+    "grade": "6",
+    "unit": "6",
+    "type": "grammar",
+    "count": 10,
+    "file": "sets/g6-u6-verb-forms.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-word-form",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 08. WORD FORMATION",
+    "grade": "6",
+    "unit": "6",
+    "type": "word-formation",
+    "count": 5,
+    "file": "sets/g6-u6-word-form.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-error-correction",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 09. ERROR CORRECTION",
+    "grade": "6",
+    "unit": "6",
+    "type": "grammar",
+    "count": 8,
+    "file": "sets/g6-u6-error-correction.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-rewrite",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 10. SENTENCE REWRITING",
+    "grade": "6",
+    "unit": "6",
+    "type": "grammar",
+    "count": 12,
+    "file": "sets/g6-u6-rewrite.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-rearrange",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 11. WORD ORDER",
+    "grade": "6",
+    "unit": "6",
+    "type": "grammar",
+    "count": 6,
+    "file": "sets/g6-u6-rearrange.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-sentence-building",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 12. SENTENCE BUILDING",
+    "grade": "6",
+    "unit": "6",
+    "type": "grammar",
+    "count": 5,
+    "file": "sets/g6-u6-sentence-building.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-reading-cloze",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 13. READING CLOZE",
+    "grade": "6",
+    "unit": "6",
+    "type": "reading",
+    "count": 5,
+    "file": "sets/g6-u6-reading-cloze.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-reading-comprehension",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 14. READING COMPREHENSION",
+    "grade": "6",
+    "unit": "6",
+    "type": "reading",
+    "count": 5,
+    "file": "sets/g6-u6-reading-comprehension.json",
+    "status": "published"
+  },
+  {
+    "id": "g6-u6-reading-true-false",
+    "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 15. READING TRUE / FALSE",
+    "grade": "6",
+    "unit": "6",
+    "type": "reading",
+    "count": 4,
+    "file": "sets/g6-u6-reading-true-false.json",
+    "status": "published"
   }
 ]
