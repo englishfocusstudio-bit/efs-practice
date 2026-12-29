@@ -1,0 +1,54 @@
+{
+  "id": "g6-u6-reading-cloze",
+  "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 13. READING CLOZE",
+  "type": "reading",
+  "cards": [
+    {
+      "front": "XIV.1. Tet is a national and (1) ______ festival in Viet Nam. Before Tet, people clean their houses and (2) ______ them with flowers and colourful lanterns. Children often wear new clothes. On the first days of Tet, they (3) ______ lucky money in red envelopes. Families visit their relatives and (4) ______ one another a happy New Year. Tet is a time for family (5) ______. — Choose the answer for blank (1).",
+      "A": "traditional",
+      "B": "music",
+      "C": "summer",
+      "D": "school",
+      "key": "A",
+      "explanation": "national and ___ festival: traditional là tính từ song song với national, phù hợp nghĩa lễ hội truyền thống.\n\nCÁC LỰA CHỌN:\nA. traditional — truyền thống\nB. music — âm nhạc\nC. summer — mùa hè\nD. school — trường học"
+    },
+    {
+      "front": "XIV.2. Tet is a national and (1) ______ festival in Viet Nam. Before Tet, people clean their houses and (2) ______ them with flowers and colourful lanterns. Children often wear new clothes. On the first days of Tet, they (3) ______ lucky money in red envelopes. Families visit their relatives and (4) ______ one another a happy New Year. Tet is a time for family (5) ______. — Choose the answer for blank (2).",
+      "A": "celebrate",
+      "B": "decorate",
+      "C": "receive",
+      "D": "wish",
+      "key": "B",
+      "explanation": "them = houses; with flowers and colourful lanterns → decorate them with... = trang trí chúng bằng...\n\nCÁC LỰA CHỌN:\nA. celebrate — đón mừng\nB. decorate — trang trí\nC. receive — nhận\nD. wish — chúc"
+    },
+    {
+      "front": "XIV.3. Tet is a national and (1) ______ festival in Viet Nam. Before Tet, people clean their houses and (2) ______ them with flowers and colourful lanterns. Children often wear new clothes. On the first days of Tet, they (3) ______ lucky money in red envelopes. Families visit their relatives and (4) ______ one another a happy New Year. Tet is a time for family (5) ______. — Choose the answer for blank (3).",
+      "A": "buy",
+      "B": "sell",
+      "C": "receive",
+      "D": "make",
+      "key": "C",
+      "explanation": "lucky money in red envelopes → receive lucky money = nhận lì xì.\n\nCÁC LỰA CHỌN:\nA. buy — mua\nB. sell — bán\nC. receive — nhận\nD. make — làm"
+    },
+    {
+      "front": "XIV.4. Tet is a national and (1) ______ festival in Viet Nam. Before Tet, people clean their houses and (2) ______ them with flowers and colourful lanterns. Children often wear new clothes. On the first days of Tet, they (3) ______ lucky money in red envelopes. Families visit their relatives and (4) ______ one another a happy New Year. Tet is a time for family (5) ______. — Choose the answer for blank (4).",
+      "A": "watch",
+      "B": "cook",
+      "C": "clean",
+      "D": "wish",
+      "key": "D",
+      "explanation": "wish one another a happy New Year = chúc nhau năm mới vui vẻ.\n\nCÁC LỰA CHỌN:\nA. watch — xem\nB. cook — nấu\nC. clean — dọn dẹp\nD. wish — chúc"
+    },
+    {
+      "front": "XIV.5. Tet is a national and (1) ______ festival in Viet Nam. Before Tet, people clean their houses and (2) ______ them with flowers and colourful lanterns. Children often wear new clothes. On the first days of Tet, they (3) ______ lucky money in red envelopes. Families visit their relatives and (4) ______ one another a happy New Year. Tet is a time for family (5) ______. — Choose the answer for blank (5).",
+      "A": "gatherings",
+      "B": "homework",
+      "C": "subjects",
+      "D": "exams",
+      "key": "A",
+      "explanation": "family gatherings = các buổi sum họp gia đình; Tet is a time for... = Tết là dịp để...\n\nCÁC LỰA CHỌN:\nA. gatherings — buổi sum họp\nB. homework — bài tập về nhà\nC. subjects — môn học\nD. exams — kỳ thi"
+    }
+  ],
+  "grade": "6",
+  "unit": "6"
+}
