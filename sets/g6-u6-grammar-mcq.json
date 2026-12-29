@@ -1,0 +1,97 @@
+{
+  "id": "g6-u6-grammar-mcq",
+  "title": "GRADE 6 - UNIT 6: OUR TET HOLIDAY - 06. GRAMMAR MCQ",
+  "type": "grammar",
+  "cards": [
+    {
+      "front": "V.1. Children should ______ their grandparents good health.",
+      "A": "wishing",
+      "B": "wishes",
+      "C": "wish",
+      "D": "to wish",
+      "key": "C",
+      "explanation": "Should là động từ khuyết thiếu; theo sau là wish nguyên mẫu. wish someone good health = chúc ai sức khỏe.\n\nCÁC LỰA CHỌN:\nA. wishing — V-ing\nB. wishes — V-s\nC. wish — V nguyên mẫu\nD. to wish — to V",
+      "grammarSignal": "should",
+      "grammarStructure": "S + should + V nguyên mẫu"
+    },
+    {
+      "front": "V.2. You ______ ask for lucky money. It is not polite.",
+      "A": "are",
+      "B": "do",
+      "C": "should",
+      "D": "shouldn’t",
+      "key": "D",
+      "explanation": "It is not polite = không lịch sự → lời khuyên không nên.\n\nCÁC LỰA CHỌN:\nA. are — be\nB. do — trợ động từ\nC. should — nên\nD. shouldn’t — không nên",
+      "grammarSignal": "not polite",
+      "grammarStructure": "S + shouldn’t + V"
+    },
+    {
+      "front": "V.3. Would your sister like ______ to make banh chung?",
+      "A": "to learn",
+      "B": "learning",
+      "C": "learn",
+      "D": "learns",
+      "key": "A",
+      "explanation": "Would like diễn tả mong muốn/lời mời; trước một động từ cần to + V.\n\nCÁC LỰA CHỌN:\nA. to learn — to V\nB. learning — V-ing\nC. learn — V nguyên mẫu\nD. learns — V-s",
+      "grammarSignal": "Would ... like",
+      "grammarStructure": "Would + S + like + to V?"
+    },
+    {
+      "front": "V.4. We don’t have ______ flowers for Tet.",
+      "A": "some",
+      "B": "any",
+      "C": "a",
+      "D": "an",
+      "key": "B",
+      "explanation": "don’t tạo phủ định; flowers số nhiều → any, không dùng a/an.\n\nCÁC LỰA CHỌN:\nA. some — một vài (khẳng định)\nB. any — chút/nào (phủ định)\nC. a — một (N số ít)\nD. an — một (N số ít)",
+      "grammarSignal": "don’t; flowers",
+      "grammarStructure": "S + don't/doesn't + V + any + N"
+    },
+    {
+      "front": "V.5. ______ children get lucky money at Tet.",
+      "A": "A",
+      "B": "An",
+      "C": "Some",
+      "D": "Much",
+      "key": "C",
+      "explanation": "children là danh từ đếm được số nhiều; some phù hợp câu khẳng định.\n\nCÁC LỰA CHỌN:\nA. A — một\nB. An — một\nC. Some — một số\nD. Much — nhiều (N không đếm được)",
+      "grammarSignal": "children",
+      "grammarStructure": "Some + N số nhiều"
+    },
+    {
+      "front": "V.6. You should ______ your room before Tet.",
+      "A": "cleans",
+      "B": "cleaning",
+      "C": "to clean",
+      "D": "clean",
+      "key": "D",
+      "explanation": "Sau should dùng clean nguyên mẫu, không chia theo chủ ngữ.\n\nCÁC LỰA CHỌN:\nA. cleans — V-s\nB. cleaning — V-ing\nC. to clean — to V\nD. clean — V nguyên mẫu",
+      "grammarSignal": "should",
+      "grammarStructure": "should + V"
+    },
+    {
+      "front": "V.7. There is ______ sticky rice in the kitchen.",
+      "A": "some",
+      "B": "many",
+      "C": "a",
+      "D": "an",
+      "key": "A",
+      "explanation": "sticky rice là gạo nếp, danh từ không đếm được; some phù hợp khẳng định.\n\nCÁC LỰA CHỌN:\nA. some — một ít\nB. many — nhiều (N số nhiều)\nC. a — một\nD. an — một",
+      "grammarSignal": "There is; sticky rice",
+      "grammarStructure": "There is + some + N không đếm được"
+    },
+    {
+      "front": "V.8. ______ I help my parents prepare for Tet?",
+      "A": "Does",
+      "B": "Should",
+      "C": "Am",
+      "D": "Has",
+      "key": "B",
+      "explanation": "Câu hỏi xin lời khuyên: Should I ...? Động từ help giữ nguyên.\n\nCÁC LỰA CHỌN:\nA. Does — trợ động từ ngôi 3 số ít\nB. Should — có nên\nC. Am — be ngôi I\nD. Has — have ngôi 3 số ít",
+      "grammarSignal": "I + help; hỏi lời khuyên",
+      "grammarStructure": "Should + S + V?"
+    }
+  ],
+  "grade": "6",
+  "unit": "6"
+}
